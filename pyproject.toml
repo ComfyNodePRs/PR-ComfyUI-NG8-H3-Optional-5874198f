@@ -1,0 +1,17 @@
+[project]
+name = "ng8-h3-optional"
+version = "1.0.0"
+description = "Optional image references and automatic text-to-video resolution fallback for MiniMax H3 workflows in ComfyUI."
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Network-Guy8/ComfyUI-NG8-H3-Optional"
+Documentation = "https://github.com/Network-Guy8/ComfyUI-NG8-H3-Optional#readme"
+"Bug Tracker" = "https://github.com/Network-Guy8/ComfyUI-NG8-H3-Optional/issues"
+
+[tool.comfy]
+PublisherId = "network-guy8"
+DisplayName = "NG8 H3 Optional"
+Icon = ""
